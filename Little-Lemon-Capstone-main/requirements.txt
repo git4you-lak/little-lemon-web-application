@@ -1,0 +1,4 @@
+Django>=4.2
+djangorestframework>=3.14
+mysqlclient>=2.1.0; platform_system!='Windows' or True
+djangorestframework-authtoken>=1.1
